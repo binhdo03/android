@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- TIÊU ĐỀ (ĐỔI THEO MÀN) -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THÊM NGÀNH MỚI"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- MÃ NGÀNH -->
+    <EditText
+        android:id="@+id/edtMaNganh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập mã ngành"/>
+
+    <!-- TÊN NGÀNH -->
+    <EditText
+        android:id="@+id/edtTenNganh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập tên ngành"
+        android:layout_marginTop="8dp"/>
+
+    <!-- SPINNER KHOA -->
+    <Spinner
+        android:id="@+id/spKhoa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+    <!-- CỤM NÚT -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <!-- XÓA (CHỈ HIỆN KHI CẬP NHẬT) -->
+        <Button
+            android:id="@+id/btnXoa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xóa"
+            app:backgroundTint="#E53935"
+            android:textColor="#FFFFFF"
+            android:visibility="gone"/>
+
+        <!-- HỦY -->
+        <Button
+            android:id="@+id/btnHuy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hủy"
+            android:layout_marginStart="12dp"/>
+
+        <!-- LƯU -->
+        <Button
+            android:id="@+id/btnLuu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lưu"
+            android:layout_marginStart="12dp"/>
+    </LinearLayout>
+
+</LinearLayout>

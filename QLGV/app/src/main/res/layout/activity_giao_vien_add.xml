@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FA"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ===== TIÊU ĐỀ ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THÊM GIÁO VIÊN MỚI"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1A73E8"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ===== MÃ GV ===== -->
+        <EditText
+            android:id="@+id/edtMaGV"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Mã GV (VD: GV001)"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"/>
+
+        <!-- ===== HỌ TÊN ===== -->
+        <EditText
+            android:id="@+id/edtHoTen"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Họ và tên đầy đủ"
+            android:layout_marginTop="10dp"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"/>
+
+        <!-- ===== HỌC HÀM + HỌC VỊ ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:id="@+id/edtHocHam"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Học hàm (GS/PGS)"
+                android:background="@android:drawable/editbox_background"
+                android:padding="10dp"/>
+
+            <EditText
+                android:id="@+id/edtHocVi"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:hint="Học vị (TS/ThS/KS)"
+                android:background="@android:drawable/editbox_background"
+                android:padding="10dp"/>
+        </LinearLayout>
+
+        <!-- ===== EMAIL ===== -->
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Email"
+            android:layout_marginTop="10dp"
+            android:inputType="textEmailAddress"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"/>
+
+        <!-- ===== SỐ ĐIỆN THOẠI ===== -->
+        <EditText
+            android:id="@+id/edtSdt"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Số điện thoại"
+            android:layout_marginTop="10dp"
+            android:inputType="phone"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"/>
+
+        <!-- ===== LINK ẢNH ===== -->
+        <EditText
+            android:id="@+id/edtAnh"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Link ảnh (VD: /images/giaovien/a.jpg)"
+            android:layout_marginTop="10dp"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"/>
+
+        <!-- ===== CHỌN KHOA ===== -->
+        <Spinner
+            android:id="@+id/spKhoaAdd"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:background="@android:drawable/editbox_background"/>
+
+        <!-- ===== NÚT ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Hủy"
+                android:textAllCaps="false"
+                android:backgroundTint="#9E9E9E"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="Lưu hồ sơ"
+                android:textAllCaps="false"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_margin="8dp"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="5dp"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- DÒNG 1: TÊN LỚP + NÚT CẬP NHẬT -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvTenLop"
+                android:text="Lớp: CĐ49CNAI"
+                android:textStyle="bold"
+                android:textColor="#1565C0"
+                android:textSize="16sp"
+                android:layout_alignParentStart="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnCapNhat"
+                android:text="Cập nhật"
+                android:textAllCaps="false"
+                android:textSize="13sp"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#43A047"
+                android:layout_alignParentEnd="true"
+                android:layout_width="90dp"
+                android:layout_height="36dp"/>
+        </RelativeLayout>
+
+        <!-- GVCN -->
+        <TextView
+            android:id="@+id/tvGVCN"
+            android:text="GVCN: Nguyễn Thị Lệ"
+            android:textSize="14sp"
+            android:textColor="#212121"
+            android:layout_marginTop="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- NGÀY -->
+        <TextView
+            android:id="@+id/tvNgay"
+            android:text="Từ ngày: 14/12/2025"
+            android:textSize="13sp"
+            android:textColor="#757575"
+            android:layout_marginTop="2dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

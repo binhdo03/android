@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PCGD" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Màu chủ đạo (tùy chọn) -->
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#0D47A1</item>
+        <item name="colorAccent">#3F51B5</item>
+    </style>
+
+</resources>

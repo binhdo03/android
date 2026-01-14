@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".SinhVienActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- KHUNG ẢNH -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgAnh"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:src="@android:drawable/sym_def_app_icon"
+                        android:background="#eee"
+                        android:scaleType="centerCrop"/>
+
+                    <Button
+                        android:id="@+id/btnChonAnh"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Chọn ảnh"
+                        android:textSize="12sp"/>
+                </LinearLayout>
+
+                <!-- KHUNG NHẬP LIỆU -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginStart="16dp">
+
+                    <EditText
+                        android:id="@+id/edtMaSV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Mã sinh viên" />
+                    <EditText
+                        android:id="@+id/edtHoTen"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Họ tên sinh viên" />
+                    <EditText
+                        android:id="@+id/edtNamSinh"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Năm sinh"
+                        android:inputType="number"/>
+                    <EditText
+                        android:id="@+id/edtLop"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Lớp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CÁC NÚT CHỨC NĂNG -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="16dp">
+
+                <Button android:id="@+id/btnThem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thêm" />
+                <Button android:id="@+id/btnLuu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lưu" android:layout_marginStart="8dp" />
+                <Button android:id="@+id/btnHuy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hủy" android:layout_marginStart="8dp" />
+                <Button android:id="@+id/btnXoa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Xóa" android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Danh sách sinh viên"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"/>
+
+            <!-- ĐÃ ĐỔI THÀNH LISTVIEW -->
+            <ListView
+                android:id="@+id/lvSinhVien"
+                android:layout_width="match_parent"
+                android:layout_height="343dp"
+                android:layout_marginTop="8dp"
+                android:background="#f0f0f0" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- THANH TÌM KIẾM VÀ THOÁT -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="16dp">
+
+        <EditText
+            android:id="@+id/edtTimKiem"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="Tìm kiếm theo lớp..."/>
+        <Button
+            android:id="@+id/btnThoat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thoát" />
+    </LinearLayout>
+
+</LinearLayout>
